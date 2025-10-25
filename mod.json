@@ -1,0 +1,17 @@
+{
+	"geode": "4.9.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "robotoskunk.geode-richard-gamer",
+	"name": "geode-richard-gamer",
+	"version": "v1.0.0",
+	"developer": "RobotoSkunk",
+	"description": "richard gamer.",
+	"dependencies": {
+		"geode.node-ids": ">=v1.20.0"
+	}
+}
